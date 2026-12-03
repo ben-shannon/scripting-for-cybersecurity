@@ -13,3 +13,4 @@ This repository contains my practical work for the Scripting for Cybersecurity m
 - Lab 08 - File Tests and Applied Decision-Making
 - Lab 09 - for Loops and Repetitive Security Tasks
 - Lab 10 -  while Loops and Safer Iteration
+- Pythonlabs
